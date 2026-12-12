@@ -28,3 +28,4 @@ extern const uint32_t ${NAME}[] = {
 ${HEX}};
 } // namespace mlsdk::el::compute::precompiled
 " @ONLY)
+file(TOUCH "${ARGS_OUTPUT_FILE}")

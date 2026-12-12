@@ -32,3 +32,4 @@ const std::map<std::string_view, std::tuple<const uint32_t *const, const std::si
 ${ENTRIES}};
 } // namespace mlsdk::el::compute
 " @ONLY)
+file(TOUCH "${ARGS_OUTPUT_FILE}")
