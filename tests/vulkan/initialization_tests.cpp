@@ -96,8 +96,8 @@ createDevice(vk::raii::Instance &instance, std::vector<const char *> enabledLaye
         }
         auto deviceExtensions = enabledExtensions;
         const auto extensionProperties = physicalDevice.enumerateDeviceExtensionProperties();
-        if (mlsdk::el::utils::hasExtension(extensionProperties, VK_KHR_PORTABILITY_SUBSET_EXTENSION_NAME)) {
-            deviceExtensions.push_back(VK_KHR_PORTABILITY_SUBSET_EXTENSION_NAME);
+        if (mlsdk::el::utils::hasExtension(extensionProperties, "VK_KHR_portability_subset")) {
+            deviceExtensions.push_back("VK_KHR_portability_subset");
         }
 
         // Verify that device supports all enabled extensions
